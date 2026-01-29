@@ -1,0 +1,5 @@
+{
+  "name": "Adaptive Vocabulary Trainer",
+  "description": "An intelligent vocabulary learning application that adapts to your unique learning style. The app analyzes your performance across different word-grouping strategies (semantic, phonetic, morphological) and personalizes your learning path to maximize retention and efficiency.",
+  "requestFramePermissions": []
+}
